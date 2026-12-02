@@ -31,7 +31,7 @@
 # SOFTWARE.
 #
 # Changelog
-#              - version 0.6.0 added drag and drop of files and folders
+#     2026-12-02 version 0.6.0 added drag and drop of files and folders
 #                              removed sidebar and added BufferView
 #                              reformat source with tclfmt
 #                              fixing tclint warnings
